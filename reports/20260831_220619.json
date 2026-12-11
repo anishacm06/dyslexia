@@ -1,0 +1,986 @@
+{
+  "summary": {
+    "total_events": 82,
+    "transcript_count": 3,
+    "struggle_count": 27,
+    "attention_count": 47
+  },
+  "events": [
+    {
+      "event_type": "session_start",
+      "timestamp": 1788194185.210448,
+      "data": {
+        "passage_path": "passages\\sample.txt",
+        "passage": "The little boy walked to school every morning. He carried a small blue bag and enjoyed reading books with his friends. His teacher encouraged him to read slowly and clearly."
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194192.449776,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -2.1704167559780463
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194192.4955702,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": 2.4166495938553445
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194192.9852211,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": 0.8752174780121219
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194193.4867914,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -7.679770322784474
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194193.990402,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -2.298490574491111
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194194.4875822,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -7.711893895992568
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194194.987903,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -7.849927881381175
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194195.4943461,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -1.5963557591152961
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194195.977675,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -0.04329187452342691
+      }
+    },
+    {
+      "event_type": "transcript",
+      "timestamp": 1788194186.1658394,
+      "data": {
+        "text": "es Chaos De programmes"
+      }
+    },
+    {
+      "event_type": "alignment",
+      "timestamp": 1788194186.1658394,
+      "data": {
+        "results": [
+          {
+            "expected": "the",
+            "actual": "es",
+            "status": "substitution"
+          },
+          {
+            "expected": "little",
+            "actual": "chaos",
+            "status": "substitution"
+          },
+          {
+            "expected": "boy",
+            "actual": "de",
+            "status": "substitution"
+          },
+          {
+            "expected": "walked",
+            "actual": "programmes",
+            "status": "substitution"
+          },
+          {
+            "expected": "to",
+            "actual": "",
+            "status": "omission"
+          },
+          {
+            "expected": "school",
+            "actual": "",
+            "status": "omission"
+          },
+          {
+            "expected": "every",
+            "actual": "",
+            "status": "omission"
+          },
+          {
+            "expected": "morning",
+            "actual": "",
+            "status": "omission"
+          }
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788194186.1658394,
+      "data": {
+        "event_type": "substitution",
+        "expected": "the",
+        "actual": "es",
+        "severity": "medium",
+        "syllables": [
+          "the"
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788194186.1658394,
+      "data": {
+        "event_type": "substitution",
+        "expected": "little",
+        "actual": "chaos",
+        "severity": "medium",
+        "syllables": [
+          "lit",
+          "tle"
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788194186.1658394,
+      "data": {
+        "event_type": "substitution",
+        "expected": "boy",
+        "actual": "de",
+        "severity": "medium",
+        "syllables": [
+          "bo",
+          "y"
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788194186.1658394,
+      "data": {
+        "event_type": "substitution",
+        "expected": "walked",
+        "actual": "programmes",
+        "severity": "medium",
+        "syllables": [
+          "wa",
+          "lke",
+          "d"
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788194186.1658394,
+      "data": {
+        "event_type": "omission",
+        "expected": "to",
+        "actual": "",
+        "severity": "medium",
+        "syllables": [
+          "to"
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788194186.1658394,
+      "data": {
+        "event_type": "omission",
+        "expected": "school",
+        "actual": "",
+        "severity": "medium",
+        "syllables": [
+          "scho",
+          "ol"
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788194186.1658394,
+      "data": {
+        "event_type": "omission",
+        "expected": "every",
+        "actual": "",
+        "severity": "medium",
+        "syllables": [
+          "e",
+          "ve",
+          "ry"
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788194186.1658394,
+      "data": {
+        "event_type": "omission",
+        "expected": "morning",
+        "actual": "",
+        "severity": "medium",
+        "syllables": [
+          "morn",
+          "ing"
+        ]
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194196.482298,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -11.112293703544001
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194196.981611,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -1.8268891423057687
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194197.569979,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -6.137336301621269
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194198.0333712,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -10.056432070987887
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194198.5339715,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -5.92906250961765
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194199.027075,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -8.53249928875747
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194199.5350347,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -10.83482778558325
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194200.0048807,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -6.31870913368027
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194200.513198,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -8.853765539227995
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194201.0091505,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -11.040769844277134
+      }
+    },
+    {
+      "event_type": "transcript",
+      "timestamp": 1788194196.4426112,
+      "data": {
+        "text": "Okay, let's move on to the back."
+      }
+    },
+    {
+      "event_type": "alignment",
+      "timestamp": 1788194196.4426112,
+      "data": {
+        "results": [
+          {
+            "expected": "",
+            "actual": "okay",
+            "status": "insertion"
+          },
+          {
+            "expected": "",
+            "actual": "let",
+            "status": "insertion"
+          },
+          {
+            "expected": "",
+            "actual": "s",
+            "status": "insertion"
+          },
+          {
+            "expected": "",
+            "actual": "move",
+            "status": "insertion"
+          },
+          {
+            "expected": "",
+            "actual": "on",
+            "status": "insertion"
+          },
+          {
+            "expected": "to",
+            "actual": "to",
+            "status": "correct"
+          },
+          {
+            "expected": "school",
+            "actual": "the",
+            "status": "substitution"
+          },
+          {
+            "expected": "every",
+            "actual": "back",
+            "status": "substitution"
+          },
+          {
+            "expected": "morning",
+            "actual": "",
+            "status": "omission"
+          },
+          {
+            "expected": "he",
+            "actual": "",
+            "status": "omission"
+          },
+          {
+            "expected": "carried",
+            "actual": "",
+            "status": "omission"
+          },
+          {
+            "expected": "a",
+            "actual": "",
+            "status": "omission"
+          },
+          {
+            "expected": "small",
+            "actual": "",
+            "status": "omission"
+          },
+          {
+            "expected": "blue",
+            "actual": "",
+            "status": "omission"
+          },
+          {
+            "expected": "bag",
+            "actual": "",
+            "status": "omission"
+          },
+          {
+            "expected": "and",
+            "actual": "",
+            "status": "omission"
+          },
+          {
+            "expected": "enjoyed",
+            "actual": "",
+            "status": "omission"
+          }
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788194196.4426112,
+      "data": {
+        "event_type": "substitution",
+        "expected": "school",
+        "actual": "the",
+        "severity": "medium",
+        "syllables": [
+          "scho",
+          "ol"
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788194196.4426112,
+      "data": {
+        "event_type": "substitution",
+        "expected": "every",
+        "actual": "back",
+        "severity": "medium",
+        "syllables": [
+          "e",
+          "ve",
+          "ry"
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788194196.4426112,
+      "data": {
+        "event_type": "omission",
+        "expected": "morning",
+        "actual": "",
+        "severity": "medium",
+        "syllables": [
+          "morn",
+          "ing"
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788194196.4426112,
+      "data": {
+        "event_type": "omission",
+        "expected": "he",
+        "actual": "",
+        "severity": "medium",
+        "syllables": [
+          "he"
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788194196.4426112,
+      "data": {
+        "event_type": "omission",
+        "expected": "carried",
+        "actual": "",
+        "severity": "medium",
+        "syllables": [
+          "car",
+          "ried"
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788194196.4426112,
+      "data": {
+        "event_type": "omission",
+        "expected": "a",
+        "actual": "",
+        "severity": "medium",
+        "syllables": [
+          "a"
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788194196.4426112,
+      "data": {
+        "event_type": "omission",
+        "expected": "small",
+        "actual": "",
+        "severity": "medium",
+        "syllables": [
+          "sma",
+          "ll"
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788194196.4426112,
+      "data": {
+        "event_type": "omission",
+        "expected": "blue",
+        "actual": "",
+        "severity": "medium",
+        "syllables": [
+          "blu",
+          "e"
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788194196.4426112,
+      "data": {
+        "event_type": "omission",
+        "expected": "bag",
+        "actual": "",
+        "severity": "medium",
+        "syllables": [
+          "ba",
+          "g"
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788194196.4426112,
+      "data": {
+        "event_type": "omission",
+        "expected": "and",
+        "actual": "",
+        "severity": "medium",
+        "syllables": [
+          "a",
+          "nd"
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788194196.4426112,
+      "data": {
+        "event_type": "omission",
+        "expected": "enjoyed",
+        "actual": "",
+        "severity": "medium",
+        "syllables": [
+          "en",
+          "joyed"
+        ]
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194201.5255852,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -6.0481842825716
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194202.040018,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -2.3062593196131016
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194202.5044632,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -10.806867963969653
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194203.0416172,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -8.593149632748494
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194203.5336258,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -5.9977311624152225
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194204.0384169,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -4.820559136489695
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194204.5386465,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -6.256057555844795
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194205.0366597,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -6.797370598170987
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194205.5336928,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -7.673020158346869
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194206.014837,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -10.74159682564556
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194206.5272217,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -11.674240851025305
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194207.0230546,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -2.4824720104714406
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194207.5149772,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -3.8797911981014592
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194208.020376,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -7.154672678481945
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194208.5185647,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -7.280556804676099
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194209.0121043,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -0.5569108961177265
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194209.5253973,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -2.2612947209106493
+      }
+    },
+    {
+      "event_type": "transcript",
+      "timestamp": 1788194201.4802651,
+      "data": {
+        "text": "I'm beeirling Complete"
+      }
+    },
+    {
+      "event_type": "alignment",
+      "timestamp": 1788194201.4802651,
+      "data": {
+        "results": [
+          {
+            "expected": "morning",
+            "actual": "i",
+            "status": "substitution"
+          },
+          {
+            "expected": "he",
+            "actual": "m",
+            "status": "substitution"
+          },
+          {
+            "expected": "carried",
+            "actual": "beeirling",
+            "status": "substitution"
+          },
+          {
+            "expected": "a",
+            "actual": "complete",
+            "status": "substitution"
+          },
+          {
+            "expected": "small",
+            "actual": "",
+            "status": "omission"
+          },
+          {
+            "expected": "blue",
+            "actual": "",
+            "status": "omission"
+          },
+          {
+            "expected": "bag",
+            "actual": "",
+            "status": "omission"
+          },
+          {
+            "expected": "and",
+            "actual": "",
+            "status": "omission"
+          }
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788194201.4802651,
+      "data": {
+        "event_type": "substitution",
+        "expected": "morning",
+        "actual": "i",
+        "severity": "medium",
+        "syllables": [
+          "morn",
+          "ing"
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788194201.4802651,
+      "data": {
+        "event_type": "substitution",
+        "expected": "he",
+        "actual": "m",
+        "severity": "medium",
+        "syllables": [
+          "he"
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788194201.4802651,
+      "data": {
+        "event_type": "substitution",
+        "expected": "carried",
+        "actual": "beeirling",
+        "severity": "medium",
+        "syllables": [
+          "car",
+          "ried"
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788194201.4802651,
+      "data": {
+        "event_type": "substitution",
+        "expected": "a",
+        "actual": "complete",
+        "severity": "medium",
+        "syllables": [
+          "a"
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788194201.4802651,
+      "data": {
+        "event_type": "omission",
+        "expected": "small",
+        "actual": "",
+        "severity": "medium",
+        "syllables": [
+          "sma",
+          "ll"
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788194201.4802651,
+      "data": {
+        "event_type": "omission",
+        "expected": "blue",
+        "actual": "",
+        "severity": "medium",
+        "syllables": [
+          "blu",
+          "e"
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788194201.4802651,
+      "data": {
+        "event_type": "omission",
+        "expected": "bag",
+        "actual": "",
+        "severity": "medium",
+        "syllables": [
+          "ba",
+          "g"
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788194201.4802651,
+      "data": {
+        "event_type": "omission",
+        "expected": "and",
+        "actual": "",
+        "severity": "medium",
+        "syllables": [
+          "a",
+          "nd"
+        ]
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194210.0474591,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -5.974707200734446
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194210.5479906,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -5.3786610652713
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194211.0415432,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -4.81857512413866
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194211.5425484,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -7.4544889143261255
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194212.0407915,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -7.954016177141481
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194212.5415928,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -8.982122368884603
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194213.0436974,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -7.9389722611529185
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194213.5473895,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -6.348435342550195
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194214.021103,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -12.709314787516561
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194214.5206094,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -11.645437337670916
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788194215.0428002,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": 1.3729455047064918
+      }
+    },
+    {
+      "event_type": "session_end",
+      "timestamp": 1788194215.57911,
+      "data": {
+        "duration_seconds": 30.368661880493164
+      }
+    }
+  ]
+}

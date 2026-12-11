@@ -1,0 +1,433 @@
+{
+  "summary": {
+    "total_events": 50,
+    "transcript_count": 4,
+    "struggle_count": 4,
+    "attention_count": 36
+  },
+  "events": [
+    {
+      "event_type": "session_start",
+      "timestamp": 1788097774.8646674,
+      "data": {
+        "passage_path": "passages\\sample.txt",
+        "passage": "The little boy walked to school every morning. He carried a small blue bag and enjoyed reading books with his friends. His teacher encouraged him to read slowly and clearly."
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097780.190992,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -6.0860715633922435
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097780.2292666,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -7.190608786551184
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097780.7281926,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -3.5482049782799066
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097781.2366285,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -1.6108279796948506
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097781.7199738,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -5.68238018366876
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097782.2218132,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -5.237390769391394
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097782.729586,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -5.938365483030653
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097783.2212892,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -3.2612882162318044
+      }
+    },
+    {
+      "event_type": "transcript",
+      "timestamp": 1788097775.819328,
+      "data": {
+        "text": "bureau를 찍는 거 IV"
+      }
+    },
+    {
+      "event_type": "alignment",
+      "timestamp": 1788097775.819328,
+      "data": {
+        "results": [
+          {
+            "expected": "the",
+            "actual": "bureau를",
+            "status": "substitution"
+          }
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788097775.819328,
+      "data": {
+        "event_type": "substitution",
+        "expected": "the",
+        "actual": "bureau를",
+        "severity": "medium"
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097783.7186878,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -2.6941973038489877
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097784.2100103,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": 0.46822600486813326
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097784.7117696,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -1.9221643819052845
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097785.2081826,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": 0.4178191222807468
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097785.7088819,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -3.0473903773341497
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097786.2187421,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -6.867067500451422
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097786.7186723,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -5.961303830403415
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097787.2197304,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -2.993764152031194
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097787.7216609,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": 1.8851036316969703
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097788.2258222,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": 4.977439492630982
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097788.7253578,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": 0.696210995541827
+      }
+    },
+    {
+      "event_type": "transcript",
+      "timestamp": 1788097783.530886,
+      "data": {
+        "text": "도사를 gels해 따� devi ㅎㅎ"
+      }
+    },
+    {
+      "event_type": "alignment",
+      "timestamp": 1788097783.530886,
+      "data": {
+        "results": [
+          {
+            "expected": "the",
+            "actual": "도사를",
+            "status": "substitution"
+          }
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788097783.530886,
+      "data": {
+        "event_type": "substitution",
+        "expected": "the",
+        "actual": "도사를",
+        "severity": "medium"
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097789.2109966,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -8.396986408822599
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097789.711315,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -9.322769309129253
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097790.2118165,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -7.139400094380312
+      }
+    },
+    {
+      "event_type": "transcript",
+      "timestamp": 1788097788.9121864,
+      "data": {
+        "text": "It does my little back and enjoyed."
+      }
+    },
+    {
+      "event_type": "alignment",
+      "timestamp": 1788097788.9121864,
+      "data": {
+        "results": [
+          {
+            "expected": "the",
+            "actual": "it",
+            "status": "substitution"
+          }
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788097788.9121864,
+      "data": {
+        "event_type": "substitution",
+        "expected": "the",
+        "actual": "it",
+        "severity": "medium"
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097793.2168217,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": 5.009925744066005
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097793.7148623,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": 4.465123345515576
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097794.2149775,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -6.475989924918224
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097794.732938,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -0.41993599131495896
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097795.2343302,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -0.6790838930232691
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097796.2455904,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -0.4603196329625463
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097796.737941,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -2.482095373556895
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097797.2469532,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": -2.2025417908658405
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097798.2317343,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": 2.317402529597738
+      }
+    },
+    {
+      "event_type": "transcript",
+      "timestamp": 1788097792.1215758,
+      "data": {
+        "text": "his friendsWH eachother in for his sake!"
+      }
+    },
+    {
+      "event_type": "alignment",
+      "timestamp": 1788097792.1215758,
+      "data": {
+        "results": [
+          {
+            "expected": "the",
+            "actual": "his",
+            "status": "substitution"
+          }
+        ]
+      }
+    },
+    {
+      "event_type": "struggle",
+      "timestamp": 1788097792.1215758,
+      "data": {
+        "event_type": "substitution",
+        "expected": "the",
+        "actual": "his",
+        "severity": "medium"
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097798.7196147,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": 2.9741057660421957
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097799.2183437,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": 4.484831747612064
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097799.7187512,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": 1.0439916201027997
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097800.2192645,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": 2.3151351104382774
+      }
+    },
+    {
+      "event_type": "attention",
+      "timestamp": 1788097800.738204,
+      "data": {
+        "status": "Focused",
+        "yaw_degrees": 8.442391482366444
+      }
+    },
+    {
+      "event_type": "session_end",
+      "timestamp": 1788097801.4887135,
+      "data": {
+        "duration_seconds": 26.624046087265015
+      }
+    }
+  ]
+}

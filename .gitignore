@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.env
+sessions/
+# Encryption key
+report.key
+
+# Encrypted reports
+reports/encrypted/
